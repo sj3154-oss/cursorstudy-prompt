@@ -1,0 +1,18 @@
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+
+.value {
+  font-size: 14px;
+  color: var(--text-primary);
+}

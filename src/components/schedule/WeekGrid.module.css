@@ -1,0 +1,87 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0 24px;
+}
+
+.column {
+  background: var(--bg-surface);
+  border-radius: var(--radius-card);
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-subtle);
+}
+
+.columnToday {
+  box-shadow: inset 3px 0 0 var(--accent-green);
+}
+
+.header {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.dayLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.dateLabel {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.dateToday {
+  color: var(--accent-green);
+}
+
+.events {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.more {
+  font-size: 12px;
+  color: var(--text-secondary);
+  padding: 4px 8px;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 24px 16px;
+}
+
+.weekLabel {
+  font-size: 14px;
+  font-weight: 700;
+  min-width: 140px;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 425px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

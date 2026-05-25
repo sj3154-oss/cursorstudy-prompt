@@ -1,0 +1,140 @@
+.wrap {
+  padding: 0 24px 24px;
+}
+
+.table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.colTime {
+  width: 72px;
+}
+
+.colDept {
+  width: 120px;
+}
+
+.colStatus {
+  width: 80px;
+}
+
+.colNotes {
+  width: 28%;
+}
+
+.th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  background: var(--bg-elevated);
+  border-bottom: 2px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.row {
+  cursor: pointer;
+}
+
+.row:hover .td {
+  background: var(--bg-card-hover);
+}
+
+.rowPast .title,
+.rowPast .time {
+  opacity: 0.55;
+}
+
+.time {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.title {
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.dept {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.notes {
+  font-size: 13px;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statusDone {
+  color: var(--accent-green);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.statusPending {
+  color: var(--text-warning);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.statusUnknown {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.dateRow .td {
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-green);
+  background: var(--bg-base);
+  border-bottom: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--border-subtle);
+}
+
+.dateRow:first-child .td {
+  border-top: none;
+}
+
+.compact .td,
+.compact .th {
+  padding: 8px 12px;
+}
+
+@media (max-width: 768px) {
+  .colNotes,
+  .notesCol {
+    display: none;
+  }
+
+  .colDept {
+    width: 90px;
+  }
+}

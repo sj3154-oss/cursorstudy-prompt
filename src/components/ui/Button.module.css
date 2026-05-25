@@ -1,0 +1,61 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.14px;
+  transition: background 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dark {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
+.dark:hover:not(:disabled) {
+  background: var(--bg-card-hover);
+}
+
+.outlined {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
+.outlined:hover:not(:disabled) {
+  background: var(--bg-elevated);
+}
+
+.green {
+  background: var(--accent-green);
+  color: #000000;
+}
+
+.green:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.uppercase {
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  font-weight: 600;
+}
+
+.small {
+  padding: 4px 12px;
+  font-size: 12px;
+}
+
+.active {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}

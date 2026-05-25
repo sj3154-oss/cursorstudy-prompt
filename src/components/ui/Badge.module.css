@@ -1,0 +1,31 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-min);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.33;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.default {
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+}
+
+.blue {
+  background: rgba(83, 157, 245, 0.15);
+  color: var(--text-announcement);
+}
+
+.red {
+  background: rgba(243, 114, 127, 0.15);
+  color: var(--text-negative);
+}
+
+.green {
+  background: rgba(30, 215, 96, 0.15);
+  color: var(--accent-green);
+}

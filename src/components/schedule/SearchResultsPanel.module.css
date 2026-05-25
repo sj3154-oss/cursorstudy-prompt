@@ -1,0 +1,22 @@
+.panel {
+  margin: 0 0 16px;
+  padding: 16px 24px;
+  background: var(--bg-surface);
+  border-bottom: 2px solid var(--accent-green);
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.count {
+  color: var(--accent-green);
+}
+
+.empty {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 0;
+}
